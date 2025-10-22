@@ -1,0 +1,13 @@
+# File lingkungan
+.env
+
+# Dependensi Node.js
+node_modules/
+
+# File sementara atau log
+*.log
+npm-debug.log
+
+# Folder build atau output
+dist/
+build/
