@@ -18,10 +18,16 @@ const connectDB = async () => {
     try {
         await sequelize.authenticate();
         console.log('MySQL Connection has been established successfully.');
+
+        // Tambahkan ini untuk membuat tabel otomatis dari model
+        await sequelize.sync({ alter: true });
+        console.log('Database synchronized.');
+
     } catch (error) {
         console.error('Unable to connect to the database:', error);
         process.exit(1);
     }
 };
+
 
 module.exports = { sequelize, connectDB };

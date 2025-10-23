@@ -21,6 +21,7 @@ router.get('/profile', protect, (req, res) => {
     res.status(200).json(req.user);
 });
 
+
 // BARU: Route untuk laporan suara yang diproteksi
 router.post('/laporan-suara', protect, upload.single('audio'), async (req, res) => {
     try {

@@ -10,4 +10,4 @@ npm-debug.log
 
 # Folder build atau output
 dist/
-build/
+build/".env" 
